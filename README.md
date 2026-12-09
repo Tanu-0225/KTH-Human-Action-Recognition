@@ -8,7 +8,7 @@ Developed with Anavi Malhotra, Bhavya Sharma, and Piyush Jaiswal under the guida
 
 ## Demo
 
-[Watch the demo video](results/action_demo.mp4)
+https://github.com/user-attachments/assets/ee4aaa0e-1ed3-4c4e-97d9-f2da7e590526
 
 Six fixed test clips from person 02, scenario d1, shown with their saved whole-video SVM predictions. The recording includes the running-to-jogging error: five of six demo clips are correct. [Still preview](results/action_demo.png) · [Clip details](results/action_demo_cases.csv).
 
