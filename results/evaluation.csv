@@ -1,0 +1,4 @@
+Method,TestVideos,CorrectVideos,VideoAccuracy
+Per-frame Harris + 1-NN,216,79,0.365740740740741
+STIP HOG/HOF + BoW + 5-NN,216,187,0.865740740740741
+STIP HOG/HOF + BoW + linear SVM,216,187,0.865740740740741
