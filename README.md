@@ -6,6 +6,12 @@ A MATLAB reconstruction of a B.Tech project for recognizing six human actions fr
 
 Developed with Anavi Malhotra, Bhavya Sharma, and Piyush Jaiswal under the guidance of Mr. Nikhil Vivek Shrivas. The reconstruction is based on the original project report.
 
+## Demo
+
+https://github.com/user-attachments/assets/ee4aaa0e-1ed3-4c4e-97d9-f2da7e590526
+
+Six fixed test clips from person 02, scenario d1, shown with their saved whole-video SVM predictions. The recording includes the running-to-jogging error: five of six demo clips are correct. [Still preview](results/action_demo.png) · [Clip details](results/action_demo_cases.csv).
+
 ## High-level architecture
 
 ```mermaid
@@ -55,6 +61,7 @@ Evaluation treats each whole AVI file as one example; it does not use the offici
 │   ├── extract_all.m        # Extract descriptors for the dataset
 │   ├── train_and_evaluate.m # Train and evaluate the motion-based classifiers
 │   └── results/            # Motion-based accuracy and confusion matrix
+├── tools/record_demo.py    # Record test clips with saved SVM predictions
 └── results/                # Frame-based results and verified predictions
 ```
 
@@ -95,6 +102,12 @@ train_and_evaluate
 ```
 
 Generated feature caches and models are stored as MAT files. Each evaluation saves accuracy and a confusion matrix in its corresponding `results/` folder.
+
+To reproduce the recording with Python, Pillow, and FFmpeg:
+
+```bash
+python tools/record_demo.py --dataset ../KTH-dataset
+```
 
 ## Results
 
