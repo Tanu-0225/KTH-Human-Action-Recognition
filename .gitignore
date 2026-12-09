@@ -3,6 +3,7 @@ AllFeatures.mat
 TrainFeat.mat
 run.log
 *.asv
+__pycache__/
 
 improved/STIPFeatures.mat
 improved/BoWModel.mat

@@ -1,0 +1,7 @@
+Video,Action,Prediction,Correct
+person02_boxing_d1_uncomp.avi,Boxing,Boxing,True
+person02_handclapping_d1_uncomp.avi,Hand clapping,Hand clapping,True
+person02_handwaving_d1_uncomp.avi,Hand waving,Hand waving,True
+person02_jogging_d1_uncomp.avi,Jogging,Jogging,True
+person02_running_d1_uncomp.avi,Running,Jogging,False
+person02_walking_d1_uncomp.avi,Walking,Walking,True
